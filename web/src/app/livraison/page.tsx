@@ -1,6 +1,5 @@
 import type { Metadata } from "next";
 import { ORDER_URL } from "@/config/site";
-import { deliverySteps } from "@/data/demoContent";
 import { Button } from "@/components/Button";
 import { PageHero } from "@/components/PageHero";
 import styles from "./page.module.css";
@@ -16,17 +15,12 @@ export default function LivraisonPage() {
     <>
       <PageHero
         title="Livraison"
-        text="La livraison est de retour : Auguste vient jusqu’à vous, avec la même cuisine maison."
+        text="Auguste vient jusqu’à vous"
       />
 
       <div className={`container section ${styles.page}`}>
         <div className={styles.main}>
           <div className={styles.videoBlock}>
-            <h2 className={styles.videoTitle}>Le concept, en images</h2>
-            <p className={styles.videoLead}>
-              Une courte présentation de notre livraison — du comptoir jusqu’à
-              votre porte.
-            </p>
             <div className={styles.videoFrame}>
               <video
                 className={styles.video}
@@ -42,18 +36,6 @@ export default function LivraisonPage() {
               </video>
             </div>
           </div>
-
-          <ol className={styles.steps}>
-            {deliverySteps.map((step) => (
-              <li key={step.step}>
-                <span>{step.step}</span>
-                <div>
-                  <h2>{step.title}</h2>
-                  <p>{step.text}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
         </div>
 
         <aside className={styles.info}>
@@ -65,15 +47,15 @@ export default function LivraisonPage() {
             </li>
             <li>
               <strong>Zones</strong>
-              <span>Selon votre adresse à la commande</span>
+              <span>Six-Fours-les-Plages & La Seyne-sur-Mer</span>
             </li>
             <li>
               <strong>Horaires</strong>
-              <span>Selon nos créneaux d’ouverture</span>
+              <span>Lun–Ven 11h–14h / 18h30–20h30</span>
             </li>
             <li>
               <strong>Frais de livraison</strong>
-              <span>Indiqués à la commande</span>
+              <span>1,99&nbsp;€</span>
             </li>
           </ul>
           <p className={styles.note}>
