@@ -6,7 +6,6 @@ import { Button } from "@/components/Button";
 import { PageHero } from "@/components/PageHero";
 import { OrderCTA } from "@/components/OrderCTA";
 import { SideMosaic } from "@/components/SideMosaic";
-import { UberEatsButton } from "@/components/UberEatsButton";
 import styles from "./page.module.css";
 
 export const metadata: Metadata = {
@@ -55,9 +54,8 @@ export default function CartePage() {
 
             <div className={styles.actions}>
               <Button href={ORDER_URL} size="lg">
-                Voir la carte & commander
+                Voir la carte et commander
               </Button>
-              <UberEatsButton />
             </div>
           </div>
         </SideMosaic>

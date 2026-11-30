@@ -23,7 +23,7 @@ if (empty($products)) {
 					<div class="<?php echo esc_attr(ca_class('SectionTitle', 'root', 'left', 'dark')); ?>">
 						<p class="<?php echo esc_attr(ca_class('SectionTitle', 'eyebrow')); ?>"><?php esc_html_e('À découvrir', 'comptoir-auguste'); ?></p>
 						<h2 id="featured-title" class="<?php echo esc_attr(ca_class('SectionTitle', 'title')); ?>">
-							<?php esc_html_e('La sélection', 'comptoir-auguste'); ?>
+							<?php esc_html_e('Galerie', 'comptoir-auguste'); ?>
 						</h2>
 					</div>
 				</div>
@@ -63,7 +63,7 @@ if (empty($products)) {
 						<?php esc_html_e('Voir la carte', 'comptoir-auguste'); ?>
 					</a>
 					<a class="<?php echo esc_attr(ca_class('Button', 'button', 'primary', 'md')); ?>" href="<?php echo esc_url(ca_order_url()); ?>">
-						<?php esc_html_e('Commander', 'comptoir-auguste'); ?>
+						<?php esc_html_e('Voir la carte et commander', 'comptoir-auguste'); ?>
 					</a>
 				</div>
 			</div>

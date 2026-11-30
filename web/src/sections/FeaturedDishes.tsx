@@ -69,7 +69,7 @@ export function FeaturedDishes() {
           <Reveal>
             <SectionTitle
               eyebrow="À découvrir"
-              title="La sélection"
+              title="Galerie"
             />
           </Reveal>
 
@@ -125,7 +125,7 @@ export function FeaturedDishes() {
             <Button href="/carte" variant="ghost">
               Voir la carte
             </Button>
-            <Button href={ORDER_URL}>Commander</Button>
+            <Button href={ORDER_URL}>Voir la carte et commander</Button>
           </Reveal>
         </div>
       </SideMosaic>

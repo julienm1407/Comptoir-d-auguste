@@ -77,8 +77,8 @@ function ca_delivery_options(): array
     return [
         [
             'label' => 'Livraison',
-            'text'  => 'Uber Eats',
-            'href'  => '',
+            'text'  => 'Auguste vient jusqu’à vous.',
+            'href'  => ca_page_url('livraison'),
             'icon'  => 'delivery',
         ],
         [
@@ -205,7 +205,7 @@ function ca_footer_order(): array
 {
     return [
         ['label' => 'Commander', 'href' => ca_order_url()],
-        // Livraison propre en standby — réactiver lien vers ca_page_url('livraison')
+        ['label' => 'Livraison', 'href' => ca_page_url('livraison')],
         ['label' => 'À emporter', 'href' => ca_page_url('a-emporter')],
     ];
 }

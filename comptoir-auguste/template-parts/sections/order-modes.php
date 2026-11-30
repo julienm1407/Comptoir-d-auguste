@@ -79,9 +79,8 @@ $icons = [
 
 		<div class="reveal <?php echo esc_attr(ca_class('OrderModes', 'cta')); ?>">
 			<a class="<?php echo esc_attr(ca_class('Button', 'button', 'primary', 'lg')); ?>" href="<?php echo esc_url(ca_order_url()); ?>">
-				<?php esc_html_e('Commander', 'comptoir-auguste'); ?>
+				<?php esc_html_e('Voir la carte et commander', 'comptoir-auguste'); ?>
 			</a>
-			<?php get_template_part('template-parts/components/uber', 'eats-button'); ?>
 		</div>
 	</div>
 </section>

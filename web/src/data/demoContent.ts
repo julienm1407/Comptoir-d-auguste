@@ -28,7 +28,8 @@ export const deliveryOptions: DeliveryOption[] = [
   {
     id: "delivery",
     label: "Livraison",
-    shortDescription: "Uber Eats",
+    shortDescription: "Auguste vient jusqu’à vous.",
+    href: "/livraison",
     icon: "delivery",
   },
   {

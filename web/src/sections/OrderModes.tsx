@@ -4,7 +4,6 @@ import { ORDER_URL } from "@/config/site";
 import { deliveryOptions } from "@/data/demoContent";
 import { Button } from "@/components/Button";
 import { Reveal } from "@/components/Reveal";
-import { UberEatsButton } from "@/components/UberEatsButton";
 import styles from "./OrderModes.module.css";
 
 const icons = {
@@ -191,9 +190,8 @@ export function OrderModes() {
 
         <Reveal className={styles.cta}>
           <Button href={ORDER_URL} size="lg">
-            Commander
+            Voir la carte et commander
           </Button>
-          <UberEatsButton />
         </Reveal>
       </div>
     </section>

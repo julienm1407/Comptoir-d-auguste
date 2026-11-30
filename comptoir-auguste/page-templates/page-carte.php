@@ -44,9 +44,8 @@ $categories = ca_categories();
 
 				<div class="<?php echo esc_attr(ca_class('page-carte', 'actions')); ?>">
 					<a class="<?php echo esc_attr(ca_class('Button', 'button', 'primary', 'lg')); ?>" href="<?php echo esc_url(ca_order_url()); ?>">
-						<?php esc_html_e('Voir la carte & commander', 'comptoir-auguste'); ?>
+						<?php esc_html_e('Voir la carte et commander', 'comptoir-auguste'); ?>
 					</a>
-					<?php get_template_part('template-parts/components/uber', 'eats-button'); ?>
 				</div>
 			</div>
 			<?php
